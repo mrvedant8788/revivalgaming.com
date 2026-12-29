@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="NEXUS GAMING CAFE — Zero-latency esports arena & cyber lounge featuring RTX 4090 / 4080 Super rigs, 360Hz+ displays, 10 Gbps fiber, and private VIP pods."
+  />
+  <title>NEXUS GAMING CAFE | Esports Arena &amp; Cyber Lounge</title>
+
+  <!-- Modern Esports Typography with Clean System Fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Orbitron:wght@600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Layers -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--purple" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--blue" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" aria-label="NEXUS GAMING CAFE Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon
+              points="18,2 33,10 33,26 18,34 3,26 3,10"
+              stroke="url(#nexusGrad)"
+              stroke-width="2.2"
+              fill="rgba(168,85,247,0.1)"
+            />
+            <path
+              d="M11 24V12L25 24V12"
+              stroke="url(#nexusGrad)"
+              stroke-width="2.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <defs>
+              <linearGradient id="nexusGrad" x1="3" y1="2" x2="33" y2="34" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#a855f7" />
+                <stop offset="1" stop-color="#00d4ff" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">NEXUS</span>
+          <span class="brand-sub">GAMING CAFE</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#games" class="nav-link">Games</a></li>
+          <li><a href="#specs" class="nav-link">PC Specs</a></li>
+          <li><a href="#pricing" class="nav-link">Pricing</a></li>
+          <li><a href="#memberships" class="nav-link">Memberships</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="#book" class="btn btn-primary btn-sm nav-cta">Book Session</a>
+      </nav>
+
+      <button
+        class="nav-toggle"
+        id="nav-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="main-nav"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HOME / HERO SECTION -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>42 Custom Rigs • 10 Gbps Fiber • Open Late</span>
+          </div>
+
+          <h1 class="hero-title">
+            PLAY AT
+            <span class="text-gradient">ZERO LATENCY.</span>
+            DOMINATE THE ARENA.
+          </h1>
+
+          <p class="hero-subtitle">
+            Welcome to <strong>NEXUS GAMING CAFE</strong> — Austin’s premier esports arena and cyber
+            lounge engineered for tournament-grade performance. Experience RTX 4090 &amp; 4080 Super
+            workstations, 360Hz–480Hz OLED displays, and acoustic private pods built for squads,
+            creators, and competitive grinders.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#book" class="btn btn-primary btn-lg">
+              <span>Book a Gaming Session</span>
+              <svg class="icon-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path
+                  d="M4 10H16M16 10L11 5M16 10L11 15"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+            <a href="#specs" class="btn btn-outline btn-lg">Explore Rig Specs</a>
+          </div>
+
+          <dl class="hero-metrics" aria-label="Arena Performance Highlights">
+            <div class="metric-item">
+              <dt>Refresh Rate</dt>
+              <dd>Up to 480Hz OLED</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Network Ping</dt>
+              <dd>&lt; 4ms Fiber Routing</dd>
+            </div>
+            <div class="metric-item">
+              <dt>GPU Tier</dt>
+              <dd>RTX 4070S – 4090</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Game Library</dt>
+              <dd>100+ Pre-Patched</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="visual-frame">
+            <img
+              src="assets/hero-arena.png"
+              alt="NEXUS GAMING CAFE dark esports arena with glowing neon purple and electric blue gaming stations"
+              class="hero-img"
+              loading="eager"
+            />
+            <div class="visual-overlay"></div>
+
+            <!-- Floating Telemetry HUD Badge -->
+            <div class="hud-badge hud-badge--top">
+              <span class="hud-label">ARENA STATUS</span>
+              <span class="hud-value text-blue">ONLINE • 10 GBPS</span>
+            </div>
+
+            <div class="hud-badge hud-badge--bottom">
+              <div class="hud-stat">
+                <span class="hud-label">PRO STAGE ZONE</span>
+                <span class="hud-value">360Hz DyAc+ / OLED</span>
+              </div>
+              <span class="hud-divider" aria-hidden="true"></span>
+              <div class="hud-stat">
+                <span class="hud-label">STARTING AT</span>
+                <span class="hud-value text-purple">$7 / HR</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT THE GAMING CAFE -->
+    <section class="about section" id="about">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="media-card">
+            <img
+              src="assets/vip-pod.png"
+              alt="Private VIP gaming pod at NEXUS GAMING CAFE featuring custom liquid-cooled PC and neon lighting"
+              class="about-img"
+              loading="lazy"
+            />
+            <div class="media-caption">
+              <span class="caption-tag">VIP POD 01–06</span>
+              <p>Soundproofed glass suites with RTX 4090 custom loops &amp; broadcast audio.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <span class="section-eyebrow">ABOUT THE ARENA</span>
+          <h2 class="section-title">
+            Engineered Like a <span class="text-gradient">Pro Bootcamp.</span> Styled Like a Lounge.
+          </h2>
+          <p class="section-lead">
+            Built by tournament organizers and hardware enthusiasts, NEXUS eliminates every bottleneck
+            between you and peak mechanical gameplay — no noisy fans, no packet loss, no outdated
+            peripherals.
+          </p>
+          <p class="body-copy">
+            Every workstation is imaged nightly with fresh competitive patches, verified drivers, and
+            custom thermal curves. Whether you’re warming up for Premier, hosting a 5-stack collegiate
+            scrim, or unwinding after work with espresso and sim racing, our floor staff keeps every
+            station tournament-ready.
+          </p>
+
+          <div class="pillar-grid">
+            <article class="pillar-card">
+              <div class="pillar-icon pillar-icon--purple" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M13 2L4 14H12L11 22L20 10H12L13 2Z"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div>
+                <h3>Dual-WAN 10 Gbps Fiber</h3>
+                <p>Dedicated game traffic peering with automatic failover for sub-4ms stability.</p>
+              </div>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-icon pillar-icon--blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="3" y="4" width="18" height="12" rx="2" stroke="currentColor" stroke-width="2" />
+                  <path d="M8 20H16M12 16V20" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </div>
+              <div>
+                <h3>Zero-Wait Game Updates</h3>
+                <p>Local 100 Gbps cache server keeps Valorant, CS2, Apex, and LoL always patched.</p>
+              </div>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-icon pillar-icon--purple" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M12 3C7.03 3 3 7.03 3 12V19C3 20.1 3.9 21 5 21H7V14H5V12C5 8.13 8.13 5 12 5C15.87 5 19 8.13 19 12V14H17V21H19C20.1 21 21 20.1 21 19V12C21 7.03 16.97 3 12 3Z"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                </svg>
+              </div>
+              <div>
+                <h3>Acoustic Zone Separation</h3>
+                <p>Quiet solo pods, loud 5v5 tournament rows, and an artisan espresso &amp; snack bar.</p>
+              </div>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-icon pillar-icon--blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div>
+                <h3>Sanitized Pro Gear</h3>
+                <p>UV-sanitized wireless mice, magnetic rapid-trigger keyboards, and Secretlab chairs.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. POPULAR GAMES -->
+    <section class="games section" id="games">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">PRE-INSTALLED LIBRARY</span>
+            <h2 class="section-title">Popular <span class="text-gradient">Games</span> Ready to Launch</h2>
+            <p class="section-lead">
+              Sign into Steam, Riot, Epic, or Battle.net in seconds — over 100 titles kept patched
+              and benchmark-tuned on local NVMe storage.
+            </p>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter games by category">
+            <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">
+              All Titles
+            </button>
+            <button class="filter-btn" type="button" data-filter="fps" role="tab" aria-selected="false">
+              Tactical &amp; Fighting
+            </button>
+            <button class="filter-btn" type="button" data-filter="moba-br" role="tab" aria-selected="false">
+              MOBA &amp; Battle Royale
+            </button>
+            <button class="filter-btn" type="button" data-filter="sim" role="tab" aria-selected="false">
+              Racing &amp; Arcade
+            </button>
+          </div>
+        </div>
+
+        <div class="games-grid" id="games-grid" aria-live="polite">
+          <!-- Populated dynamically from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. GAMING PC SPECIFICATIONS -->
+    <section class="specs section" id="specs">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-eyebrow">HARDWARE ARCHITECTURE</span>
+          <h2 class="section-title">
+            Gaming PC <span class="text-gradient">Specifications</span>
+          </h2>
+          <p class="section-lead">
+            Compare our three hardware tiers. Every station is thermal-tested for zero throttling
+            under sustained competitive workloads.
+          </p>
+        </div>
+
+        <div class="tier-switcher reveal" role="tablist" aria-label="Select PC specification tier">
+          <button
+            class="tier-tab active"
+            type="button"
+            data-tier="standard"
+            role="tab"
+            aria-selected="true"
+          >
+            <span class="tier-tab-name">Standard Arena</span>
+            <span class="tier-tab-rate">$7 / hr</span>
+          </button>
+          <button
+            class="tier-tab"
+            type="button"
+            data-tier="pro"
+            role="tab"
+            aria-selected="false"
+          >
+            <span class="tier-tab-name">Pro Esports Zone</span>
+            <span class="tier-tab-rate">$11 / hr</span>
+          </button>
+          <button
+            class="tier-tab"
+            type="button"
+            data-tier="vip"
+            role="tab"
+            aria-selected="false"
+          >
+            <span class="tier-tab-name">VIP Private Pod</span>
+            <span class="tier-tab-rate">$18 / hr</span>
+          </button>
+        </div>
+
+        <div class="specs-showcase reveal" id="specs-showcase" aria-live="polite">
+          <!-- Populated dynamically from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PRICING PLANS -->
+    <section class="pricing section" id="pricing">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-eyebrow">FLEXIBLE PLAY PASSES</span>
+          <h2 class="section-title">Transparent <span class="text-gradient">Pricing Plans</span></h2>
+          <p class="section-lead">
+            Pay by the hour or lock in full-day and overnight bundles. Click any pass below to
+            pre-fill your session booking.
+          </p>
+        </div>
+
+        <div class="pricing-grid" id="pricing-grid">
+          <!-- Populated dynamically from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. BOOK A GAMING SESSION FORM -->
+    <section class="booking section" id="book">
+      <div class="container booking-layout">
+        <div class="booking-info reveal">
+          <span class="section-eyebrow">INSTANT RESERVATION DEMO</span>
+          <h2 class="section-title">
+            Book Your <span class="text-gradient">Gaming Session</span>
+          </h2>
+          <p class="section-lead">
+            Lock in your preferred rig tier, time slot, and squad seat count before arriving at the
+            arena.
+          </p>
+
+          <div class="live-estimate-card">
+            <div class="estimate-header">
+              <span>Estimated Session Total</span>
+              <span class="estimate-badge" id="estimate-tier-badge">Standard Arena</span>
+            </div>
+            <div class="estimate-price-row">
+              <span class="estimate-amount" id="estimate-amount">$14.00</span>
+              <span class="estimate-breakdown" id="estimate-breakdown">
+                1 player × 2 hrs @ $7/hr
+              </span>
+            </div>
+            <ul class="estimate-perks">
+              <li>Free setup &amp; peripheral calibration included</li>
+              <li>Modify or cancel anytime before check-in</li>
+              <li>Pre-patched game launcher waiting at login</li>
+            </ul>
+          </div>
+
+          <div class="demo-notice" role="note">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" />
+              <path d="M12 8V12M12 16H12.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+            <p>
+              <strong>Frontend Demo Mode:</strong> Submitting this form validates your reservation
+              and generates an interactive booking pass in your browser. Demo reservations are not
+              sent to or stored in a backend database.
+            </p>
+          </div>
+        </div>
+
+        <div class="booking-card reveal">
+          <form id="booking-form" class="nexus-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="booking-name">Full Name <span class="req">*</span></label>
+                <input
+                  type="text"
+                  id="booking-name"
+                  name="fullName"
+                  placeholder="Alex Mercer"
+                  autocomplete="name"
+                  required
+                />
+                <span class="error-msg" id="error-booking-name" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="booking-email">Email Address <span class="req">*</span></label>
+                <input
+                  type="email"
+                  id="booking-email"
+                  name="email"
+                  placeholder="alex@example.com"
+                  autocomplete="email"
+                  required
+                />
+                <span class="error-msg" id="error-booking-email" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="booking-phone">Phone Number <span class="req">*</span></label>
+                <input
+                  type="tel"
+                  id="booking-phone"
+                  name="phone"
+                  placeholder="(512) 555-0148"
+                  autocomplete="tel"
+                  required
+                />
+                <span class="error-msg" id="error-booking-phone" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="booking-game">Primary Game (Optional)</label>
+                <select id="booking-game" name="game">
+                  <option value="Any / Decide at Station">Any / Decide at Station</option>
+                  <option value="VALORANT">VALORANT</option>
+                  <option value="Counter-Strike 2">Counter-Strike 2</option>
+                  <option value="Apex Legends">Apex Legends</option>
+                  <option value="League of Legends">League of Legends</option>
+                  <option value="Fortnite">Fortnite</option>
+                  <option value="Rocket League">Rocket League</option>
+                  <option value="Assetto Corsa Competizione">Assetto Corsa Competizione</option>
+                  <option value="Street Fighter 6">Street Fighter 6</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="booking-date">Session Date <span class="req">*</span></label>
+                <input type="date" id="booking-date" name="date" required />
+                <span class="error-msg" id="error-booking-date" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="booking-time">Start Time <span class="req">*</span></label>
+                <select id="booking-time" name="time" required>
+                  <option value="">Select a time slot</option>
+                  <option value="11:00">11:00 AM (Morning Open)</option>
+                  <option value="13:00">01:00 PM (Afternoon)</option>
+                  <option value="15:00">03:00 PM (Afternoon)</option>
+                  <option value="17:00">05:00 PM (After-Work)</option>
+                  <option value="19:00">07:00 PM (Prime Time)</option>
+                  <option value="21:00">09:00 PM (Late Night)</option>
+                  <option value="23:00">11:00 PM (Midnight Lock-In)</option>
+                </select>
+                <span class="error-msg" id="error-booking-time" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-row form-row--three">
+              <div class="form-group">
+                <label for="booking-tier">Station Tier <span class="req">*</span></label>
+                <select id="booking-tier" name="tier" required>
+                  <option value="standard">Standard Arena ($7/hr)</option>
+                  <option value="pro">Pro Esports ($11/hr)</option>
+                  <option value="vip">VIP Private Pod ($18/hr)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="booking-duration">Duration <span class="req">*</span></label>
+                <select id="booking-duration" name="duration" required>
+                  <option value="1">1 Hour</option>
+                  <option value="2" selected>2 Hours</option>
+                  <option value="3">3 Hours</option>
+                  <option value="4">4 Hours</option>
+                  <option value="7">7 Hours (Night Pass)</option>
+                  <option value="8">8 Hours (Day Pass)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="booking-players">Players <span class="req">*</span></label>
+                <input
+                  type="number"
+                  id="booking-players"
+                  name="players"
+                  min="1"
+                  max="5"
+                  value="1"
+                  required
+                />
+                <span class="error-msg" id="error-booking-players" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="booking-notes">Hardware or Squad Notes (Optional)</label>
+              <textarea
+                id="booking-notes"
+                name="notes"
+                rows="2"
+                placeholder="e.g., Seat 5-stack together, left-handed mouse setup, 1000Hz controller..."
+              ></textarea>
+            </div>
+
+            <div class="form-checkbox">
+              <input type="checkbox" id="booking-terms" name="terms" required />
+              <label for="booking-terms">
+                I understand this is a frontend demo preview (no database storage) and agree to
+                Nexus Arena conduct guidelines. <span class="req">*</span>
+              </label>
+            </div>
+            <span class="error-msg error-msg--checkbox" id="error-booking-terms" aria-live="polite"></span>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-block">
+              <span>Generate Booking Pass</span>
+              <svg class="icon-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path
+                  d="M4 10H16M16 10L11 5M16 10L11 15"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. MEMBERSHIP PLANS -->
+    <section class="memberships section" id="memberships">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-eyebrow">NEXUS LOYALTY CLUB</span>
+          <h2 class="section-title">
+            Level Up With <span class="text-gradient">Membership Plans</span>
+          </h2>
+          <p class="section-lead">
+            Roll over unused hours, unlock gear lockers, and save up to 35% on every Pro &amp; VIP
+            session.
+          </p>
+
+          <div class="billing-toggle" role="group" aria-label="Membership billing cycle">
+            <span class="billing-label active" id="label-monthly">Monthly</span>
+            <button
+              type="button"
+              class="toggle-switch"
+              id="billing-toggle-btn"
+              role="switch"
+              aria-checked="false"
+              aria-label="Toggle annual billing discount"
+            >
+              <span class="toggle-knob"></span>
+            </button>
+            <span class="billing-label" id="label-annual">
+              Annual <span class="save-pill">Save 17%</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="membership-grid" id="membership-grid">
+          <!-- Populated dynamically from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CONTACT SECTION & FOOTER -->
+    <section class="contact section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-details reveal">
+          <span class="section-eyebrow">VISIT OR MESSAGE US</span>
+          <h2 class="section-title">
+            Connect With <span class="text-gradient">NEXUS Arena</span>
+          </h2>
+          <p class="section-lead">
+            Planning a private birthday LAN, collegiate tournament, or corporate team night? Reach
+            our arena desk directly.
+          </p>
+
+          <div class="info-cards">
+            <div class="info-card">
+              <div class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M12 21C15.5 17.4 19 14.17 19 10.2C19 6.22 15.87 3 12 3C8.13 3 5 6.22 5 10.2C5 14.17 8.5 17.4 12 21Z"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                  <circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="2" />
+                </svg>
+              </div>
+              <div class="info-body">
+                <h3>Arena Location</h3>
+                <p>742 Neon Boulevard, Suite 200, Austin, TX 78701</p>
+              </div>
+              <button
+                type="button"
+                class="copy-btn"
+                data-copy="742 Neon Boulevard, Suite 200, Austin, TX 78701"
+                aria-label="Copy street address"
+              >
+                Copy
+              </button>
+            </div>
+
+            <div class="info-card">
+              <div class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" />
+                  <path d="M12 7V12L15.5 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </div>
+              <div class="info-body">
+                <h3>Operating Hours</h3>
+                <p>Mon–Thu: 11:00 AM – 2:00 AM • Fri–Sun: Open 24 Hours</p>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <div class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M4 6H20V18H4V6Z"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linejoin="round"
+                  />
+                  <path d="M4 7L12 13L20 7" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div class="info-body">
+                <h3>Direct Desk &amp; Discord</h3>
+                <p>bookings@nexusgamingcafe.demo • (512) 555-0194</p>
+              </div>
+              <button
+                type="button"
+                class="copy-btn"
+                data-copy="bookings@nexusgamingcafe.demo"
+                aria-label="Copy contact email"
+              >
+                Copy
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-card reveal">
+          <h3>Send an Event or Membership Inquiry</h3>
+          <p class="form-subcopy">
+            Client-side demo form — validates input and displays an instant preview confirmation.
+          </p>
+
+          <form id="contact-form" class="nexus-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Your Name <span class="req">*</span></label>
+                <input type="text" id="contact-name" name="name" placeholder="Jordan Vance" required />
+                <span class="error-msg" id="error-contact-name" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Email <span class="req">*</span></label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  placeholder="jordan@teamnexus.gg"
+                  required
+                />
+                <span class="error-msg" id="error-contact-email" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-topic">Inquiry Topic</label>
+              <select id="contact-topic" name="topic">
+                <option value="General Arena Question">General Arena Question</option>
+                <option value="Membership Inquiry">Membership Inquiry</option>
+                <option value="Private LAN / Birthday Event">Private LAN / Birthday Event</option>
+                <option value="Tournament Hosting">Tournament Hosting</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message <span class="req">*</span></label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="4"
+                placeholder="Tell us about your squad size, event date, or membership question..."
+                required
+              ></textarea>
+              <span class="error-msg" id="error-contact-message" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn-outline btn-lg btn-block">Send Inquiry Preview</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Commercial Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo">
+          <span class="brand-text">
+            <span class="brand-name">NEXUS</span>
+            <span class="brand-sub">GAMING CAFE</span>
+          </span>
+        </a>
+        <p>
+          Commercial-grade esports lounge &amp; LAN arena template built with clean HTML5, CSS3, and
+          Vanilla JavaScript for modern gaming venues.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Arena Navigation</h4>
+        <ul>
+          <li><a href="#about">About Nexus</a></li>
+          <li><a href="#games">Popular Games</a></li>
+          <li><a href="#specs">PC Specifications</a></li>
+          <li><a href="#pricing">Pricing Plans</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Reservations &amp; Club</h4>
+        <ul>
+          <li><a href="#book">Book a Session</a></li>
+          <li><a href="#memberships">Membership Tiers</a></li>
+          <li><a href="#contact">Private Events</a></li>
+          <li><a href="#contact">Arena Location</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Arena Specs</h4>
+        <ul>
+          <li><span>42 Custom Liquid/Air Rigs</span></li>
+          <li><span>10 Gbps Symmetrical Fiber</span></li>
+          <li><span>240Hz / 360Hz / 480Hz OLED</span></li>
+          <li><span>Weekly Friday LAN Cups</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year">2026</span> NEXUS GAMING CAFE. Commercial Demo Template.</p>
+      <p class="footer-note">No backend database connected • Interactive client-side demo</p>
+    </div>
+  </footer>
+
+  <!-- Booking Confirmation Receipt Modal -->
+  <div
+    class="modal-backdrop"
+    id="booking-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-panel">
+      <button
+        type="button"
+        class="modal-close"
+        id="modal-close-btn"
+        aria-label="Close booking confirmation"
+      >
+        &times;
+      </button>
+
+      <div class="modal-badge">DEMO PASS GENERATED</div>
+      <h3 id="modal-title">Session Summary Ready</h3>
+      <p class="modal-subtitle">
+        Present this preview reference at the Nexus front desk. Reminder: this is a client-side demo
+        preview and is not stored in a database.
+      </p>
+
+      <div class="receipt-box" id="receipt-details">
+        <!-- Populated dynamically by js/app.js -->
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn btn-outline" id="copy-pass-btn">Copy Pass Summary</button>
+        <button type="button" class="btn btn-primary" id="modal-done-btn">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
